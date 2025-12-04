@@ -1,0 +1,38 @@
+
+### Get Call
+GET http://localhost:4004/odata/v4/demosrv/Books
+?$expand=author
+Content-Type: application/json
+
+
+### Post Call
+POST http://localhost:4004/odata/v4/demosrv/Books
+Content-Type: application/json
+Accept: application/json
+
+{
+    "ID": 2,
+    "title": "xyz",
+    "description": "abc",
+    "author": [
+        {
+          "ID": 2,
+          "name": "xys",
+          "books_ID": 2
+        }
+    ]
+}
+
+### Put Call
+PUT  http://localhost:4004/odata/v4/demosrv/Books(2)
+Content-Type: application/json
+Accept: application/json
+
+{
+    "title": "xyz_update",
+    "description": "abc_update"
+}
+
+### Delete Call
+DELETE http://localhost:4004/odata/v4/demosrv/Booksth(2)
+Accept: application/json
